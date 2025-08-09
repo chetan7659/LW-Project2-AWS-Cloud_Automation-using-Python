@@ -1,0 +1,38 @@
+2025-08-09 05:32:23,977 - aws_menu - ERROR - Error creating S3 bucket: An error occurred (InvalidAccessKeyId) when calling the CreateBucket operation: The AWS Access Key Id you provided does not exist in our records.
+2025-08-09 05:32:24,090 - aws_menu - ERROR - Error creating EC2 instance: Parameter validation failed:
+Invalid type for parameter KeyName, value: None, type: <class 'NoneType'>, valid types: <class 'str'>
+2025-08-09 05:36:13,878 - aws_menu - ERROR - Error creating S3 bucket: An error occurred (InvalidAccessKeyId) when calling the CreateBucket operation: The AWS Access Key Id you provided does not exist in our records.
+2025-08-09 05:36:15,960 - aws_menu - ERROR - Error creating EC2 instance: An error occurred (AuthFailure) when calling the RunInstances operation: AWS was not able to validate the provided access credentials
+2025-08-09 05:37:01,146 - aws_menu - ERROR - Error creating S3 bucket: An error occurred (InvalidAccessKeyId) when calling the CreateBucket operation: The AWS Access Key Id you provided does not exist in our records.
+2025-08-09 05:37:03,175 - aws_menu - ERROR - Error creating EC2 instance: An error occurred (AuthFailure) when calling the RunInstances operation: AWS was not able to validate the provided access credentials
+2025-08-09 05:50:32,016 - aws_menu - ERROR - Error creating S3 bucket: Parameter validation failed:
+Invalid bucket name "": Bucket name must match the regex "^[a-zA-Z0-9.\-_]{1,255}$" or be an ARN matching the regex "^arn:(aws).*:(s3|s3-object-lambda):[a-z\-0-9]*:[0-9]{12}:accesspoint[/:][a-zA-Z0-9\-.]{1,63}$|^arn:(aws).*:s3-outposts:[a-z\-0-9]+:[0-9]{12}:outpost[/:][a-zA-Z0-9\-]{1,63}[/:]accesspoint[/:][a-zA-Z0-9\-]{1,63}$"
+2025-08-09 05:50:32,086 - aws_menu - ERROR - Error creating EC2 instance: Parameter validation failed:
+Invalid type for parameter KeyName, value: None, type: <class 'NoneType'>, valid types: <class 'str'>
+2025-08-09 05:50:57,870 - aws_menu - ERROR - Error creating S3 bucket: An error occurred (InvalidAccessKeyId) when calling the CreateBucket operation: The AWS Access Key Id you provided does not exist in our records.
+2025-08-09 05:50:57,883 - aws_menu - ERROR - Error creating EC2 instance: Parameter validation failed:
+Invalid type for parameter KeyName, value: None, type: <class 'NoneType'>, valid types: <class 'str'>
+2025-08-09 05:55:51,625 - aws_menu - ERROR - Error creating S3 bucket: An error occurred (InvalidAccessKeyId) when calling the CreateBucket operation: The AWS Access Key Id you provided does not exist in our records.
+2025-08-09 05:55:51,746 - aws_menu - ERROR - Error creating EC2 instance: Parameter validation failed:
+Invalid type for parameter KeyName, value: None, type: <class 'NoneType'>, valid types: <class 'str'>
+2025-08-09 06:07:56,392 - aws_menu - ERROR - Error creating S3 bucket: An error occurred (InvalidBucketName) when calling the CreateBucket operation: The specified bucket is not valid.
+2025-08-09 06:07:56,479 - aws_menu - ERROR - Error creating EC2 instance: Parameter validation failed:
+Invalid type for parameter KeyName, value: None, type: <class 'NoneType'>, valid types: <class 'str'>
+2025-08-09 06:09:32,908 - aws_menu - ERROR - Error creating S3 bucket: An error occurred (InvalidLocationConstraint) when calling the CreateBucket operation: The specified location-constraint is not valid
+2025-08-09 06:09:32,918 - aws_menu - ERROR - Error creating EC2 instance: Parameter validation failed:
+Invalid type for parameter KeyName, value: None, type: <class 'NoneType'>, valid types: <class 'str'>
+2025-08-09 06:10:16,919 - aws_menu - ERROR - Error creating S3 bucket: An error occurred (IllegalLocationConstraintException) when calling the CreateBucket operation: The us-east-1 location constraint is incompatible for the region specific endpoint this request was sent to.
+2025-08-09 06:10:16,933 - aws_menu - ERROR - Error creating EC2 instance: Parameter validation failed:
+Invalid type for parameter KeyName, value: None, type: <class 'NoneType'>, valid types: <class 'str'>
+2025-08-09 06:24:52,883 - aws_menu - INFO - S3 bucket 'aug9s3buccet' created successfully.
+2025-08-09 06:24:55,792 - aws_menu - ERROR - Error creating EC2 instance: An error occurred (InvalidKeyPair.NotFound) when calling the RunInstances operation: The key pair 'your-key-pair-name' does not exist
+2025-08-09 06:28:52,631 - aws_menu - INFO - S3 bucket 'asdr09' created successfully.
+2025-08-09 06:28:55,877 - aws_menu - INFO - EC2 instance created with ID: i-02b7484415d9eb55b
+2025-08-09 06:29:04,472 - aws_menu - INFO - Monitoring EC2 i-02b7484415d9eb55b CPU for 1 minutes...
+2025-08-09 06:29:06,061 - aws_menu - WARNING - No CPU data for instance i-02b7484415d9eb55b yet.
+2025-08-09 06:30:07,870 - aws_menu - WARNING - No size data for bucket asdr09 yet.
+2025-08-09 06:31:15,119 - aws_menu - INFO - Starting auto management for i-02b7484415d9eb55b...
+2025-08-09 06:31:16,831 - aws_menu - WARNING - No CPU data available for i-02b7484415d9eb55b
+2025-08-09 06:32:20,184 - aws_menu - WARNING - No CPU data available for i-02b7484415d9eb55b
+2025-08-09 06:33:21,735 - aws_menu - WARNING - No CPU data available for i-02b7484415d9eb55b
+2025-08-09 06:34:23,399 - aws_menu - INFO - Instance i-02b7484415d9eb55b CPU usage: 16.48%
